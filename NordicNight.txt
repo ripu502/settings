@@ -1,0 +1,71 @@
+Step 1: Set Up the 2-Line Deloitte Green Prompt
+macOS uses zsh as its default shell. We will update your .zshrc file to create the 2-line prompt with your complete working directory and the $ symbol, utilizing Deloitte's signature brand green (#86BC25).
+
+Open your Terminal.
+
+Run this command to open your configuration file:
+
+bash
+nano ~/.zshrc
+Scroll to the bottom of the file (if it has content) and paste the following code:
+
+bash
+# ==========================================
+# DELOITTE THEME TERMINAL PROMPT
+# ==========================================
+# Enable colors
+autoload -U colors && colors
+
+# PROMPT CONFIGURATION
+# %F{#86BC25} : Sets text color to Deloitte Green
+# %d          : Displays the complete/absolute working directory path
+# %f          : Resets text color back to default
+# \n          : Drops down to the second line
+# $           : The command entry symbol
+
+PROMPT=$'%F{#86BC25}%d%f\n$ '
+Save and exit by pressing Control + O, then Enter, and finally Control + X.
+
+Apply the changes immediately by running:
+
+bash
+source ~/.zshrc
+Step 2: Configure the Font, Size, and Window (The "Import" Equivalent)
+Now, let's configure the Terminal app itself to use size 18 readable fonts, high contrast, and open as a full window by default.
+
+In the top menu bar, click Terminal > Settings... (or press Command + ,).
+
+Go to the Profiles tab at the top.
+
+On the left sidebar, select the Pro profile (this has a high-contrast black background by default, which pairs perfectly with Deloitte Green).
+
+Under the Text section on the right:
+
+Click the Change... button next to Font.
+
+Select Menlo or Monaco (these are the most readable coding fonts on Mac).
+
+Change the Size to 18.
+
+Go to the Window section for this profile:
+
+Under Window Size, increase the Columns to 150 and Rows to 50 (this simulates a full-window launch on most Mac displays).
+
+Make it the Default Startup Theme:
+
+Look at the left sidebar where the profiles are listed.
+
+Click on the Pro profile so it's highlighted.
+
+At the very bottom of that sidebar, click the Default button. The profile should now say "Pro (Default)".
+
+Step 3: Test Your Setup
+Completely quit the Terminal app (Command + Q) and reopen it.
+
+You should now see:
+
+A large, high-contrast black window that fills most of your screen.
+
+Highly readable size-18 text.
+
+A crisp, two-line prompt where the top line is your full directory path in Deloitte Green, and the bottom line is a clean $ waiting for your commands.
